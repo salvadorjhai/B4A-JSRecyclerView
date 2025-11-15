@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="con" path="org.eclipse.jdt.USER_LIBRARY/B4A-28-9.30"/>
+	<classpathentry kind="lib" path="C:/Android-SDK/extras/b4a_remote/com/android/support/recyclerview-v7/27.0.2/classes.jar" sourcepath="C:/android/sdk/sources/android-23/android/support/v7"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.USER_LIBRARY/Android Support Library"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
